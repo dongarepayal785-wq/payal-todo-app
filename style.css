@@ -1,0 +1,171 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2ff;
+    color: #222;
+    padding: 40px 15px;
+}
+
+/* Main Container */
+.container {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #142850;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #142850;
+    margin-top: 30px;
+}
+
+/* Input Form */
+#form {
+    display: flex;
+    gap: 10px;
+}
+
+#text {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#form button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Task Counter */
+#count {
+    color: #2563eb;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    padding: 9px 13px;
+    border: none;
+    border-radius: 7px;
+    background-color: #dbeafe;
+    color: #142850;
+    cursor: pointer;
+}
+
+#clear-completed {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+/* Task List */
+#list {
+    list-style: none;
+}
+
+#list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px;
+    margin-bottom: 12px;
+    background-color: #f1f5f9;
+    border-radius: 9px;
+}
+
+#list li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+/* Completed Tasks */
+#list li.done span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Done and Delete Buttons */
+#list button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#list button[data-action="toggle"] {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+#list button[data-action="delete"] {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+/* Hover Effects */
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Keyboard Accessibility */
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 500px) {
+
+    .container {
+        padding: 20px 15px;
+    }
+
+    #form {
+        flex-direction: column;
+    }
+
+    #form button {
+        width: 100%;
+    }
+
+    #list li {
+        flex-wrap: wrap;
+    }
+
+}
